@@ -1,7 +1,4 @@
-import numpy
-
-
 class Model:
-    countries: numpy.ndarray
-    chosen_country: []
-    guess: []
+    countries: list
+    chosen_country: list
+    guess: list
